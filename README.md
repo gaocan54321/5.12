@@ -81,3 +81,92 @@ To know more about its features, check out our [website](https://scaffoldeth.io)
 We welcome contributions to Scaffold-ETH 2!
 
 Please see [CONTRIBUTING.MD](https://github.com/scaffold-eth/scaffold-eth-2/blob/main/CONTRIBUTING.md) for more information and guidelines for contributing to Scaffold-ETH 2.
+
+
+# 🛡️ Monad Shield
+
+**Real-time Anti-money laundering monitoring and dynamic reputation system on Monad blockchain**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Built with Scaffold-ETH 2](https://img.shields.io/badge/Built%20with-Scaffold--ETH%202-blue)](https://scaffoldeth.io)
+[![Solidity ^0.8.20](https://img.shields.io/badge/Solidity-^0.8.20-363636.svg)](https://soliditylang.org)
+
+---
+
+## 📌 Overview
+
+Monad Shield is a decentralized application (dApp) that leverages Monad's blazing-fast 0.4s block time to provide **real-time transaction monitoring** and **dynamic reputation management** on the blockchain.
+
+### Key Features
+
+- 🚨 **Real-time AML Detection**: Automatically analyze transactions and flag suspicious activity
+- ❄️ **Asset Freezing**: Instantly freeze high-risk accounts to prevent fund transfers
+- 📊 **Batch Analysis**: Process multiple transactions simultaneously for comprehensive auditing
+- 🏆 **Soul-bound Reputation**: Non-transferable NFT badges that track user behavior and achievements
+- 📈 **Dynamic Scoring**: Time-weighted reputation system with decay mechanisms
+
+---
+
+## 🎯 Use Cases
+
+### For Compliance Teams
+- Monitor large transactions in real-time
+- Automatically freeze suspicious accounts
+- Generate audit trails for regulatory reporting
+
+### For DAOs & Communities
+- Issue soul-bound badges to active contributors
+- Track reputation based on governance participation
+- Gate access to exclusive features based on reputation scores
+
+### For Security Researchers
+- Analyze transaction patterns for suspicious behavior
+- Report malicious activities and earn reputation
+- Build on-chain credit history
+
+---
+
+## 🏗️ Architecture
+
+### Smart Contracts
+
+#### 1. `AMLAgent.sol`
+Anti-money laundering monitoring contract with:
+- 4-tier risk classification (Low/Medium/High/Critical)
+- Automatic account freezing for high-risk transactions
+- Batch transaction analysis
+- Risk score tracking and threshold management
+
+**Risk Thresholds:**
+| Amount | Risk Level | Action |
+|--------|-----------|--------|
+| < 10 ETH | Low | Pass |
+| 10-100 ETH | Medium | Log only |
+| 100-500 ETH | High | Auto-freeze |
+| > 500 ETH | Critical | Freeze + Alert |
+
+#### 2. `ReputationBadge.sol`
+Soul-bound token (SBT) reputation system with:
+- Non-transferable NFT badges (ERC721)
+- Dynamic reputation scoring
+- Batch badge minting
+- Time-based reputation decay (5% per 30 days)
+- Metadata support for badge attributes
+
+---
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js >= 20.18.3
+- Yarn package manager
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/monad-shield.git
+cd monad-shield
+
+# Install dependencies
+yarn install
